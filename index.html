@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HYDRO · Saat</title>
+<meta name="description" content="HYDRO Koleksiyon N°1. Taş kapağı kaldırın, bir saat seçin, parçalarına ayrılışını izleyin.">
+<meta name="theme-color" content="#cdc1bc">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="./hydro.bin" as="fetch" crossorigin>
+  <script type="module" crossorigin src="./assets/index-DPtYl98x.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BOKr1wkr.css">
+</head>
+<body class="loading">
+<canvas id="gl" aria-hidden="true"></canvas>
+<picture class="poster" aria-hidden="true"><source media="(max-width:820px),(max-aspect-ratio:4/5)" srcset="poster-tall.webp"><img src="./poster.webp" alt="" fetchpriority="high"></picture>
+<div class="shade" aria-hidden="true"></div>
+
+<header class="top">
+  <nav aria-label="Bölümler"><button id="toTable">Masa</button><button id="toShop">Vitrin</button></nav>
+  <a class="brand" href="./" aria-label="HYDRO ana sayfa">HYDRO</a>
+  <button class="pill" id="pill" aria-label="Çantayı aç"><span id="openBag">Çanta</span><em id="count" data-n="0">0</em></button>
+</header>
+
+<section class="copy" id="copy">
+  <h1><span class="l1">Beş saat,</span> <span class="l2">bir taşın altında.</span></h1>
+  <p class="sub"><span class="go">Kaydırın, kapak yükselsin.</span><span class="hold">Saatler yerleştiriliyor</span></p>
+</section>
+<p class="choose" id="choose">Bir saat seçin</p>
+<div id="labels"></div>
+<div id="leads" aria-hidden="true"></div>
+<button class="pick" id="pick">Bu saati seç</button>
+
+<section class="sc intro" id="sIntro"><h2 class="name" id="iName"></h2><p class="s-sub" id="iKind"></p><p class="s-text" id="iLine"></p><p class="cue">Kaydırdıkça parçalarına ayrılır</p></section>
+<section class="sc right" id="sMacro"><p class="stat" id="mVph"></p><p class="s-sub">salınım, her saat</p><p class="s-text">Kadranın altındaki balans çarkı hiç durmadan gidip gelir. Tik sesi dediğiniz şey budur.</p><p class="now"><b id="mBeats">0</b> kez attı, siz bu hikâyeyi açtığınızdan beri.</p></section>
+<section class="sc left" id="sParts" aria-live="polite"><p class="dim"><b id="eMm"></b><i>mm</i></p><ol class="parts" id="ticks"></ol></section>
+<section class="sc low" id="sCal"><p class="stat"><b id="cParts"></b><i>parça</i></p><p class="s-sub" id="cName"></p></section>
+<section class="sc right" id="sBack"><p class="stat"><b id="bRes"></b><i>saat</i></p><p class="s-sub">Kurulu kalma süresi</p><p class="s-text">Rotor kolunuzla birlikte döner ve zembereği kurar. Çıkardığınızda geri sayım başlar.</p><p class="now">Şimdi çıkarırsanız <b id="bStop"></b> durur.</p></section>
+<section class="sc left" id="sNight"><h2 class="huge">Karanlıkta</h2><p class="s-text" id="nText"></p><button class="cta" id="goShop">Vitrine geç</button></section>
+<button class="lamp" id="lamp">Işığı aç</button>
+<button class="skip" id="skip">Hikâyeyi geç</button>
+
+<section class="copy2" id="copy2"><h1>Birini eve götürün</h1><p class="sub">Yaklaşmak için bir nişe dokunun.</p></section>
+<section class="panel" id="panel" aria-live="polite">
+  <div class="g"><h2 class="name" id="pName"></h2><p class="p-eye" id="pEye"></p><p class="p-desc" id="pDesc"></p></div>
+  <div class="g"><dl id="pSpecs"></dl></div>
+  <div class="g">
+    <p class="p-price"><span id="pPrice"></span><small id="pSize"></small></p>
+    <div class="acts"><button class="add" id="add">Sepete ekle</button><button class="again" id="again">Hikâyesini izle</button></div>
+  </div>
+  <div class="g p-foot">
+    <button id="back">Vitrine dön</button>
+    <div class="p-nav"><button class="arr" id="prev" aria-label="Önceki saat"><svg viewBox="0 0 10 10"><path d="M6.5 1.5 3 5l3.5 3.5"/></svg></button><span id="pCount"></span><button class="arr" id="next" aria-label="Sonraki saat"><svg viewBox="0 0 10 10"><path d="M3.5 1.5 7 5 3.5 8.5"/></svg></button></div>
+  </div>
+</section>
+
+<aside class="bag" id="bag" aria-label="Çanta" inert>
+  <header><h3>Çanta</h3><button id="closeBag">Kapat</button></header>
+  <ul id="bagList"></ul>
+  <footer>
+    <p class="total"><span>Toplam</span><b id="bagTotal">€0</b></p>
+    <button class="buy" id="buy">Satın al</button>
+    <p class="note" id="bagNote">Ödeme sistemi henüz bağlı değil.</p>
+  </footer>
+</aside>
+<div class="scrim" id="scrim"></div>
+<div class="veil" id="veil" aria-hidden="true"><div><b>HYDRO</b></div><div><b>HYDRO</b></div></div>
+<div id="spacer"></div>
+</body>
+</html>
