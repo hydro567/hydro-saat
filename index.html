@@ -6,13 +6,15 @@
 <title>HYDRO · Saat</title>
 <meta name="description" content="HYDRO Koleksiyon N°1. Taş kapağı kaldırın, bir saat seçin, parçalarına ayrılışını izleyin.">
 <meta name="theme-color" content="#cdc1bc">
-<link rel="icon" href="data:,">
+<link rel="icon" href="./simge.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" href="./hydro.bin" as="fetch" crossorigin>
-  <script type="module" crossorigin src="./assets/index-DPtYl98x.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BOKr1wkr.css">
+<meta property="og:type" content="website"><meta property="og:site_name" content="HYDRO"><meta property="og:title" content="HYDRO Saat"><meta property="og:description" content="Beş saat, beş hikâye. Kaydırdıkça parçalarına ayrılırlar.">
+<meta property="og:url" content="https://hydro567.github.io/hydro-saat/"><meta property="og:image" content="https://hydro567.github.io/hydro-saat/paylas.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+  <script type="module" crossorigin src="./assets/index-CXp9U33L.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BTro14oK.css">
 </head>
 <body class="loading">
 <canvas id="gl" aria-hidden="true"></canvas>
@@ -34,12 +36,12 @@
 <div id="leads" aria-hidden="true"></div>
 <button class="pick" id="pick">Bu saati seç</button>
 
-<section class="sc intro" id="sIntro"><h2 class="name" id="iName"></h2><p class="s-sub" id="iKind"></p><p class="s-text" id="iLine"></p><p class="cue">Kaydırdıkça parçalarına ayrılır</p></section>
-<section class="sc right" id="sMacro"><p class="stat" id="mVph"></p><p class="s-sub">salınım, her saat</p><p class="s-text">Kadranın altındaki balans çarkı hiç durmadan gidip gelir. Tik sesi dediğiniz şey budur.</p><p class="now"><b id="mBeats">0</b> kez attı, siz bu hikâyeyi açtığınızdan beri.</p></section>
+<section class="sc intro" id="sIntro"><h2 class="name" id="iName"></h2><p class="s-sub" id="iKind"></p><p class="s-text" id="iLine"></p><p class="cue">Kaydırın, hikâyesi başlasın</p></section>
+<section class="sc right act" id="sMacro"><p class="stat"><b id="aStat"></b><i id="aUnit"></i></p><p class="s-sub" id="aHead"></p><p class="s-text" id="aText"></p><p class="now" id="aNow"></p></section>
 <section class="sc left" id="sParts" aria-live="polite"><p class="dim"><b id="eMm"></b><i>mm</i></p><ol class="parts" id="ticks"></ol></section>
-<section class="sc low" id="sCal"><p class="stat"><b id="cParts"></b><i>parça</i></p><p class="s-sub" id="cName"></p></section>
+<section class="sc low" id="sCal"><p class="stat"><b id="cParts"></b><i>parça</i></p><p class="s-sub" id="cName"></p><p class="s-text"><span id="mVph"></span> salınım, her saat</p></section>
 <section class="sc right" id="sBack"><p class="stat"><b id="bRes"></b><i>saat</i></p><p class="s-sub">Kurulu kalma süresi</p><p class="s-text">Rotor kolunuzla birlikte döner ve zembereği kurar. Çıkardığınızda geri sayım başlar.</p><p class="now">Şimdi çıkarırsanız <b id="bStop"></b> durur.</p></section>
-<section class="sc left" id="sNight"><h2 class="huge">Karanlıkta</h2><p class="s-text" id="nText"></p><button class="cta" id="goShop">Vitrine geç</button></section>
+<section class="sc left" id="sNight"><h2 class="huge" id="nHead"></h2><p class="s-text" id="nText"></p><button class="cta" id="goShop">Vitrine geç</button></section>
 <button class="lamp" id="lamp">Işığı aç</button>
 <button class="skip" id="skip">Hikâyeyi geç</button>
 
@@ -48,7 +50,7 @@
   <div class="g"><h2 class="name" id="pName"></h2><p class="p-eye" id="pEye"></p><p class="p-desc" id="pDesc"></p></div>
   <div class="g"><dl id="pSpecs"></dl></div>
   <div class="g">
-    <p class="p-price"><span id="pPrice"></span><small id="pSize"></small></p>
+    <p class="p-price"><span id="pPrice"></span><span class="looks"><small id="lookName"></small><span id="looks" role="radiogroup" aria-label="Renk"></span></span></p>
     <div class="acts"><button class="add" id="add">Sepete ekle</button><button class="again" id="again">Hikâyesini izle</button></div>
   </div>
   <div class="g p-foot">
